@@ -1,0 +1,16 @@
+[project]
+name = "her2-spatial-triage"
+version = "1.0.0"
+description = "Genome-wide spatial reproducibility and single-biopsy 17q12 stratification across six HER2+ breast cancer clinical trials (n=689)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27.0",
+    "matplotlib>=3.9.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.5.0",
+    "scipy>=1.13.0",
+    "seaborn>=0.13.0",
+    "statsmodels>=0.14.0",
+]
