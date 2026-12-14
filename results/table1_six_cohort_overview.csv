@@ -1,0 +1,7 @@
+cohort,platform,design,n_her2,pcr_n,pcr_rate,n_genes
+I-SPY2 (GSE194040),Agilent 44K,Randomized 6 anti-HER2 arms,245,113,0.461,19134
+NCT02326974 (GSE243375),Illumina RNA-seq (TMM),Phase II chemo-free T-DM1+P (108 paired multi-region),129,64,0.496,56499
+transNOAH (GSE50948),Affymetrix GPL570,Phase III randomized CT+H (63) vs CT (51),114,44,0.386,21755
+CHER-LOB (GSE66305),Affymetrix GPL570,Phase II randomized H / L / H+L,88,27,0.307,21755
+Multi-Center NAC (GSE163882),Illumina RNA-seq (TPM),Multi-center neoadjuvant cohort,63,29,0.46,42829
+HTIC (GSE37946),Affymetrix GPL96,Neoadjuvant Trastuzumab+chemo,50,27,0.54,13101
