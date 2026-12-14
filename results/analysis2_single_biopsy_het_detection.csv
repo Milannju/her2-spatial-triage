@@ -1,0 +1,5 @@
+detector,patient_mean_AUROC,site1_single_AUROC,site2_single_AUROC,site1_Sens@33pct,site1_Spec@33pct,site1_NPV@33pct
+6-Gene 17q12 Amplicon (-score),0.938 (0.893-0.975),0.943 (0.890-0.983),0.882 (0.796-0.943),1.0,0.75,1.0
+ERBB2 mRNA alone (-score),0.864 (0.755-0.953),0.888 (0.765-0.972),0.799 (0.656-0.915),0.917,0.74,0.986
+HER2DX_HER2_Amplicon (-score),0.937 (0.894-0.976),0.945 (0.895-0.984),0.871 (0.784-0.934),1.0,0.75,1.0
+HER2DX_pCR_proxy (-score),0.857 (0.713-0.962),0.857 (0.679-0.967),0.799 (0.635-0.927),0.917,0.74,0.986

@@ -1,0 +1,5 @@
+model,site1_vs_site2_r,ICC_2_1,flip_rate@0.5,site1_AUROC,site2_AUROC,mean_single_biopsy_AUROC,site_gap_abs
+2-Gene (ERBB2-ESR1),0.829,0.829,0.194,0.7218,0.6302,0.676,0.0916
+All-Genome ML (200g),0.66,0.661,0.231,0.6127,0.6659,0.6393,0.0532
+HER2DX 4-Module,0.854,0.854,0.139,0.7132,0.6254,0.6693,0.0878
+SpaHER2 3-Module (Spatially Stable),0.871,0.871,0.13,0.707,0.6484,0.6777,0.0587

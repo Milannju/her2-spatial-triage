@@ -1,0 +1,13 @@
+trial,regimen,low33_n,low33_pcr,high67_n,high67_pcr,abs_diff,fisher_p
+I-SPY2,T-DM1 + Pertuzumab (Chemo-Free ADC),17,0.176,35,0.771,0.595,0.0001
+I-SPY2,Paclitaxel + H + P (Dual-Ab + Chemo),18,0.333,26,0.769,0.436,0.0056
+I-SPY2,Paclitaxel + Neratinib (TKI + Chemo),19,0.105,46,0.522,0.416,0.002
+I-SPY2,Paclitaxel + MK-2206 + H (AKTi + Chemo),4,0.25,30,0.533,0.283,0.6012
+I-SPY2,Paclitaxel + H (Single-Ab + Chemo),17,0.176,14,0.357,0.181,0.4125
+NCT02326974,T-DM1 + Pertuzumab (Chemo-Free ADC),43,0.326,86,0.581,0.256,0.0087
+CHER-LOB,Chemo + H + L (Dual Blockade),11,0.273,23,0.435,0.162,0.4653
+CHER-LOB,Chemo + H or L (Single Anti-HER2),18,0.111,36,0.333,0.222,0.1058
+transNOAH,Chemo + Trastuzumab (H+CT),24,0.333,39,0.59,0.256,0.0697
+transNOAH,Chemo Alone (No Anti-HER2),14,0.214,37,0.27,0.056,1.0
+GSE163882,Multi-Center NAC (RNA-seq),21,0.238,42,0.571,0.333,0.0164
+GSE37946,Trastuzumab + Chemo (HTIC),17,0.412,33,0.606,0.194,0.2387
